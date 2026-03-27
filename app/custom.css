@@ -1,0 +1,44 @@
+@theme inline {
+  /* blue */
+  --color-primary-50: oklch(97% 0.014 254.604);
+  --color-primary-100: oklch(93.2% 0.032 255.585);
+  --color-primary-200: oklch(88.2% 0.059 254.128);
+  --color-primary-300: oklch(80.9% 0.105 251.813);
+  --color-primary-400: oklch(70.7% 0.165 254.624);
+  --color-primary-500: oklch(62.3% 0.214 259.815);
+  --color-primary-600: oklch(54.6% 0.245 262.881);
+  --color-primary-700: oklch(48.8% 0.243 264.376);
+  --color-primary-800: oklch(42.4% 0.199 265.638);
+  --color-primary-900: oklch(37.9% 0.146 265.522);
+  --color-primary-950: oklch(28.2% 0.091 267.935);
+
+  /* yellow */
+  /*  --color-primary-50: oklch(98.7% 0.026 102.212);
+  --color-primary-100: oklch(97.3% 0.071 103.193);
+  --color-primary-200: oklch(94.5% 0.129 101.54);
+  --color-primary-300: oklch(90.5% 0.182 98.111);
+  --color-primary-400: oklch(85.2% 0.199 91.936);
+  --color-primary-500: oklch(79.5% 0.184 86.047);
+  --color-primary-600: oklch(68.1% 0.162 75.834);
+  --color-primary-700: oklch(55.4% 0.135 66.442);
+  --color-primary-800: oklch(47.6% 0.114 61.907);
+  --color-primary-900: oklch(42.1% 0.095 57.708);
+  --color-primary-950: oklch(28.6% 0.066 53.813); */
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto px-4;
+  }
+}
+
+@utility prose-base {
+  @apply font-sans text-base;
+}
